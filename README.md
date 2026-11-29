@@ -38,7 +38,7 @@ Total: **80,150** lines of code across **178** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,740 · **Forks**: 56 · **Open issues**: 229 · **Contributors**: 29
+- **Stars**: 1,740 · **Forks**: 56 · **Open issues**: 229 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **80,150** lines of code across **178** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 2 | 0 | 1 | 0 | 8 |
-| last60d | 2026-09-29 | 0 | 4 | 0 | 3 | 0 | 17 |
-| 90d | 2026-08-30 | 1 | 4 | 0 | 4 | 1 | 52 |
-| last180d | 2026-06-01 | 1 | 4 | 0 | 6 | 2 | 359 |
-| 360d | 2025-12-03 | 4 | 10 | 0 | 12 | 6 | 948 |
-| last720d | 2024-12-08 | 9 | 13 | 0 | 34 | 8 | 1883 |
+| 30d | 2026-10-30 | 0 | 2 | 0 | 1 | 0 | 8 |
+| last60d | 2026-09-30 | 0 | 4 | 0 | 3 | 0 | 16 |
+| 90d | 2026-08-31 | 1 | 4 | 0 | 4 | 1 | 33 |
+| last180d | 2026-06-02 | 1 | 4 | 0 | 6 | 2 | 345 |
+| 360d | 2025-12-04 | 4 | 10 | 0 | 12 | 6 | 927 |
+| last720d | 2024-12-09 | 9 | 13 | 0 | 34 | 8 | 1872 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for clifm lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:55:31Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:53:52Z._
