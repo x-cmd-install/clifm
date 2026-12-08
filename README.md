@@ -14,11 +14,11 @@ x install clifm
 
 ## Code insight
 
-Total: **80,150** lines of code across **178** files in the top 5 languages.
+Total: **80,164** lines of code across **178** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 63,962 | 5,649 | 11,262 | 59 |
+| C | 63,976 | 5,651 | 11,262 | 59 |
 | CHeader | 9,768 | 1,426 | 1,073 | 71 |
 | Sh | 3,043 | 732 | 672 | 39 |
 | Python | 1,864 | 169 | 294 | 2 |
@@ -33,27 +33,27 @@ Total: **80,150** lines of code across **178** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.29` (2026-09-18)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-12-06
 - **Assets in release**: 3
 
 ## Popularity
 
-- **Stars**: 1,741 · **Forks**: 56 · **Open issues**: 229 · **Contributors**: 28
+- **Stars**: 1,743 · **Forks**: 56 · **Open issues**: 229 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 51 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 204 · **Open issues**: 25 · **Commits**: 10484
+- **Releases**: 51 · **Merged PRs**: 46 · **Open PRs**: 0 · **Closed issues**: 204 · **Open issues**: 25 · **Commits**: 10485
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 2 | 0 | 1 | 0 | 7 |
-| last60d | 2026-10-07 | 0 | 2 | 0 | 3 | 0 | 9 |
-| 90d | 2026-09-07 | 1 | 4 | 0 | 4 | 1 | 25 |
-| last180d | 2026-06-09 | 1 | 4 | 0 | 6 | 2 | 333 |
-| 360d | 2025-12-11 | 4 | 10 | 0 | 11 | 6 | 898 |
-| last720d | 2024-12-16 | 9 | 13 | 0 | 31 | 8 | 1852 |
+| 30d | 2026-11-08 | 0 | 2 | 0 | 1 | 0 | 8 |
+| last60d | 2026-10-09 | 0 | 2 | 0 | 2 | 0 | 10 |
+| 90d | 2026-09-09 | 1 | 4 | 0 | 4 | 0 | 26 |
+| last180d | 2026-06-11 | 1 | 4 | 0 | 6 | 2 | 334 |
+| 360d | 2025-12-13 | 4 | 10 | 0 | 10 | 5 | 899 |
+| last720d | 2024-12-18 | 9 | 13 | 0 | 31 | 8 | 1846 |
 
 ## Release assets
 
@@ -72,4 +72,4 @@ Install metadata for clifm lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:55:54Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:38:42Z._
