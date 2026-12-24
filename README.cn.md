@@ -33,27 +33,27 @@ x install clifm
 ## 发布
 
 - **最新版本**: `v1.29` (2026-09-18)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 3 个
 
 ## 流行度
 
-- **Star**: 1,746 · **Fork**: 56 · **开放 issue**: 230 · **贡献者**: 28
+- **Star**: 1,746 · **Fork**: 57 · **开放 issue**: 231 · **贡献者**: 28
 
 ## 累计统计
 
-- **发布数**: 51 · **已合并 PR**: 46 · **开放 PR**: 0 · **已关闭 issue**: 204 · **开放 issue**: 26 · **提交数**: 10487
+- **发布数**: 51 · **已合并 PR**: 46 · **开放 PR**: 1 · **已关闭 issue**: 204 · **开放 issue**: 27 · **提交数**: 10488
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 1 | 0 | 0 | 1 | 3 |
-| last60d | 2026-10-24 | 0 | 2 | 0 | 1 | 1 | 11 |
-| 90d | 2026-09-24 | 0 | 4 | 0 | 3 | 1 | 22 |
-| last180d | 2026-06-26 | 1 | 4 | 0 | 5 | 2 | 308 |
-| 360d | 2025-12-28 | 4 | 10 | 0 | 10 | 6 | 851 |
-| last720d | 2025-01-02 | 9 | 13 | 0 | 31 | 9 | 1790 |
+| 30d | 2026-11-24 | 0 | 1 | 1 | 0 | 2 | 4 |
+| last60d | 2026-10-25 | 0 | 2 | 1 | 1 | 2 | 12 |
+| 90d | 2026-09-25 | 0 | 4 | 1 | 3 | 2 | 23 |
+| last180d | 2026-06-27 | 1 | 4 | 1 | 5 | 3 | 309 |
+| 360d | 2025-12-29 | 4 | 10 | 1 | 10 | 7 | 852 |
+| last720d | 2025-01-03 | 9 | 13 | 1 | 31 | 10 | 1787 |
 
 ## Release 资产
 
@@ -62,6 +62,21 @@ x install clifm
 | [clifm-1.29-linux-x86_64.tar.gz](https://github.com/leo-arch/clifm/releases/download/v1.29/clifm-1.29-linux-x86_64.tar.gz) | 1.5 MiB | `native/linux/x64` |
 | [clifm-1.29.tar.gz](https://github.com/leo-arch/clifm/releases/download/v1.29/clifm-1.29.tar.gz) | 1.6 MiB | `native/unknown` |
 | [clifm-1.29.tar.gz.sha256](https://github.com/leo-arch/clifm/releases/download/v1.29/clifm-1.29.tar.gz.sha256) | 84 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/clifm) 上共有 **111** 个发行版报告此项目。**28** 个 ✅ 已是最新上游版本，**66** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.29` | ✅ latest |
+| Debian 14 | `1.29` | ✅ latest |
+| Ubuntu 26.04 LTS | `1.26.3` | ⚠️ outdated |
+| Homebrew | `1.29` | ✅ latest |
+| Fedora rawhide | `1.28` | ⚠️ outdated |
+| Nix unstable | `1.29` | ✅ latest |
+| Void | `1.29` | ✅ latest |
+| Alpine edge | `1.28` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -72,4 +87,4 @@ clifm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:22:53Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:27:22Z._
