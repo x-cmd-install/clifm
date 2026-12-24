@@ -1,555 +1,261 @@
-- repo: alpine_3_18
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.11"
-  origversion: 1.11-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.11"
-  origversion: 1.11-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: "1.11"
-  origversion: 1.11-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_18
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: "1.11"
-  origversion: 1.11-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.15"
-  origversion: 1.15-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.15"
-  origversion: 1.15-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: "1.15"
-  origversion: 1.15-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: "1.15"
-  origversion: 1.15-r0
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_19
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: "1.15"
-  origversion: 1.15-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.18"
-  origversion: 1.18-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.18"
-  origversion: 1.18-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: "1.18"
-  origversion: 1.18-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: "1.18"
-  origversion: 1.18-r0
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: "1.18"
-  origversion: 1.18-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.22"
-  origversion: 1.22-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.22"
-  origversion: 1.22-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.29"
-  origversion: 1.29-r0
-  status: newest
-  summary: Shell-like, command line terminal file manager
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: "1.22"
-  origversion: 1.22-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: "1.22"
-  origversion: 1.22-r0
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: "1.22"
-  origversion: 1.22-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.25"
-  origversion: 1.25-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.25"
-  origversion: 1.25-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: "1.25"
-  origversion: 1.25-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: "1.25"
-  origversion: 1.25-r0
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: "1.25"
-  origversion: 1.25-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: 1.26.3
-  origversion: 1.26.3-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: aur
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.29"
-  origversion: 1.29-1
-  status: newest
-  summary: The command line file manager
-  maintainers:
-    - archcrack@aur
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: 1.26.3
-  origversion: 1.26.3-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: clifm
-  binname: clifm-bashcomp
-  visiblename: clifm-bashcomp
-  version: "1.29"
-  origversion: 1.29-r0
-  status: newest
-  summary: Shell-like, command line terminal file manager (bash completions)
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: 1.26.3
-  origversion: 1.26.3-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: 1.26.3
-  origversion: 1.26.3-r0
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: 1.26.3
-  origversion: 1.26.3-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.28"
-  origversion: 1.28-r0
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.28"
-  origversion: 1.28-r0
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: clifm
-  binname: clifm-doc
-  visiblename: clifm-doc
-  version: "1.28"
-  origversion: 1.28-r0
-  status: outdated
-  summary: CLI file manager (documentation)
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: "1.28"
-  origversion: 1.28-r0
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: clifm
-  binname: clifm-zsh-completion
-  visiblename: clifm-zsh-completion
-  version: "1.28"
-  origversion: 1.28-r0
-  status: outdated
-  summary: Zsh completions for clifm
-  maintainers:
-    - sod@sodface.com
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: clifm
-  binname: clifm
-  visiblename: clifm
-  version: "1.28"
-  origversion: 1.28-r1
-  status: outdated
-  summary: CLI file manager
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: clifm
-  binname: clifm-bash-completion
-  visiblename: clifm-bash-completion
-  version: "1.28"
-  origversion: 1.28-r1
-  status: outdated
-  summary: Bash completions for clifm
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: clifm
   binnames:
     - clifm
   visiblename: clifm
-  version: 1.26.3
-  origversion: 1.26.3-1
-  status: outdated
+  version: "1.29"
+  origversion: 1.29-1
+  status: newest
   maintainers:
     - krekhov.dev@gmail.com
   categories:
-    - universe/utils
-- repo: alpine_3_25
+    - utils
+- repo: alpine_3_18
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.11"
+  origversion: 1.11-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_18
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.11"
+  origversion: 1.11-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_18
   subrepo: community
   srcname: clifm
   binname: clifm-doc
   visiblename: clifm-doc
-  version: "1.28"
-  origversion: 1.28-r1
+  version: "1.11"
+  origversion: 1.11-r0
   status: outdated
   summary: CLI file manager (documentation)
   maintainers:
-    - fallback-mnt-alpine@repology
+    - sod@sodface.com
   licenses:
     - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: clifm
-  binname: clifm-fish-completion
-  visiblename: clifm-fish-completion
-  version: "1.28"
-  origversion: 1.28-r1
-  status: outdated
-  summary: Fish completions for clifm
-  maintainers:
-    - fallback-mnt-alpine@repology
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
+- repo: alpine_3_18
   subrepo: community
   srcname: clifm
   binname: clifm-zsh-completion
   visiblename: clifm-zsh-completion
-  version: "1.28"
-  origversion: 1.28-r1
+  version: "1.11"
+  origversion: 1.11-r0
   status: outdated
   summary: Zsh completions for clifm
   maintainers:
-    - fallback-mnt-alpine@repology
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.15"
+  origversion: 1.15-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.15"
+  origversion: 1.15-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: "1.15"
+  origversion: 1.15-r0
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: "1.15"
+  origversion: 1.15-r0
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_19
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: "1.15"
+  origversion: 1.15-r0
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.18"
+  origversion: 1.18-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.18"
+  origversion: 1.18-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: "1.18"
+  origversion: 1.18-r0
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: "1.18"
+  origversion: 1.18-r0
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_20
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: "1.18"
+  origversion: 1.18-r0
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.22"
+  origversion: 1.22-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.22"
+  origversion: 1.22-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: "1.22"
+  origversion: 1.22-r0
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: "1.22"
+  origversion: 1.22-r0
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: "1.22"
+  origversion: 1.22-r0
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - sod@sodface.com
   licenses:
     - GPL-2.0-or-later
 - repo: alpine_edge
@@ -565,6 +271,292 @@
     - fallback-mnt-alpine@repology
   licenses:
     - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.25"
+  origversion: 1.25-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.25"
+  origversion: 1.25-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: "1.25"
+  origversion: 1.25-r0
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: "1.25"
+  origversion: 1.25-r0
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: "1.25"
+  origversion: 1.25-r0
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: 1.26.3
+  origversion: 1.26.3-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: 1.26.3
+  origversion: 1.26.3-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: 1.26.3
+  origversion: 1.26.3-r0
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: 1.26.3
+  origversion: 1.26.3-r0
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: 1.26.3
+  origversion: 1.26.3-r0
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: debian_14
+  subrepo: forky/main
+  srcname: clifm
+  binnames:
+    - clifm
+  visiblename: clifm
+  version: "1.29"
+  origversion: 1.29-1
+  status: newest
+  maintainers:
+    - krekhov.dev@gmail.com
+  categories:
+    - utils
+- repo: alpine_3_24
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.28"
+  origversion: 1.28-r0
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.28"
+  origversion: 1.28-r0
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: "1.28"
+  origversion: 1.28-r0
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: "1.28"
+  origversion: 1.28-r0
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: "1.28"
+  origversion: 1.28-r0
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - sod@sodface.com
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.28"
+  origversion: 1.28-r1
+  status: outdated
+  summary: CLI file manager
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: clifm
+  binname: clifm-bash-completion
+  visiblename: clifm-bash-completion
+  version: "1.28"
+  origversion: 1.28-r1
+  status: outdated
+  summary: Bash completions for clifm
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: clifm
+  binname: clifm-doc
+  visiblename: clifm-doc
+  version: "1.28"
+  origversion: 1.28-r1
+  status: outdated
+  summary: CLI file manager (documentation)
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: clifm
+  binname: clifm-fish-completion
+  visiblename: clifm-fish-completion
+  version: "1.28"
+  origversion: 1.28-r1
+  status: outdated
+  summary: Fish completions for clifm
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: clifm
+  binname: clifm-zsh-completion
+  visiblename: clifm-zsh-completion
+  version: "1.28"
+  origversion: 1.28-r1
+  status: outdated
+  summary: Zsh completions for clifm
+  maintainers:
+    - fallback-mnt-alpine@repology
+  licenses:
+    - GPL-2.0-or-later
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: clifm
+  binnames:
+    - clifm
+  visiblename: clifm
+  version: "1.29"
+  origversion: 1.29-1
+  status: newest
+  maintainers:
+    - krekhov.dev@gmail.com
+  categories:
+    - utils
 - repo: alpine_edge
   subrepo: community
   srcname: clifm
@@ -634,6 +626,18 @@
   categories:
     - File tools
 - repo: aur
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.29"
+  origversion: 1.29-1
+  status: newest
+  summary: The command line file manager
+  maintainers:
+    - archcrack@aur
+  licenses:
+    - GPL-2.0-or-later
+- repo: aur
   srcname: clifm-bin
   binname: clifm-bin
   visiblename: clifm-bin
@@ -657,6 +661,28 @@
     - archcrack@aur
   licenses:
     - GPL2
+- repo: chimera
+  subrepo: user
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.29"
+  origversion: 1.29-r0
+  status: newest
+  summary: Shell-like, command line terminal file manager
+  licenses:
+    - GPL-2.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: clifm
+  binname: clifm-bashcomp
+  visiblename: clifm-bashcomp
+  version: "1.29"
+  origversion: 1.29-r0
+  status: newest
+  summary: Shell-like, command line terminal file manager (bash completions)
+  licenses:
+    - GPL-2.0-or-later
 - repo: chimera
   subrepo: user
   srcname: clifm
@@ -690,45 +716,6 @@
   summary: Shell-like, command line terminal file manager (zsh completions)
   licenses:
     - GPL-2.0-or-later
-- repo: debian_14
-  subrepo: forky/main
-  srcname: clifm
-  binnames:
-    - clifm
-  visiblename: clifm
-  version: "1.29"
-  origversion: 1.29-1
-  status: newest
-  maintainers:
-    - krekhov.dev@gmail.com
-  categories:
-    - utils
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: clifm
-  binnames:
-    - clifm
-  visiblename: clifm
-  version: "1.29"
-  origversion: 1.29-1
-  status: newest
-  maintainers:
-    - krekhov.dev@gmail.com
-  categories:
-    - utils
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: clifm
-  binnames:
-    - clifm
-  visiblename: clifm
-  version: "1.29"
-  origversion: 1.29-1
-  status: newest
-  maintainers:
-    - krekhov.dev@gmail.com
-  categories:
-    - utils
 - repo: epel_8
   srcname: clifm
   visiblename: clifm
@@ -799,20 +786,6 @@
   categories:
     - Unspecified
 - repo: fedora_41
-  subrepo: release
-  srcname: clifm
-  binnames:
-    - clifm
-  visiblename: clifm
-  version: "1.19"
-  origversion: 1.19-2.fc41
-  status: legacy
-  summary: Shell-like, command line terminal file manager
-  licenses:
-    - GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only
-  categories:
-    - Unspecified
-- repo: fedora_41
   subrepo: updates
   srcname: clifm
   binnames:
@@ -821,6 +794,20 @@
   version: 1.26.3
   origversion: 1.26.3-1.fc41
   status: outdated
+  summary: Shell-like, command line terminal file manager
+  licenses:
+    - GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only
+  categories:
+    - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: clifm
+  binnames:
+    - clifm
+  visiblename: clifm
+  version: "1.19"
+  origversion: 1.19-2.fc41
+  status: legacy
   summary: Shell-like, command line terminal file manager
   licenses:
     - GPL-2.0-only AND GPL-2.0-or-later AND GPL-3.0-only
@@ -1319,6 +1306,19 @@
   summary: 'The shell-like, command line terminal file manager: simple, fast, extensible, and lightweight as hell'
   maintainers:
     - termux@github
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: clifm
+  binnames:
+    - clifm
+  visiblename: clifm
+  version: 1.26.3
+  origversion: 1.26.3-1
+  status: outdated
+  maintainers:
+    - krekhov.dev@gmail.com
+  categories:
+    - universe/utils
 - repo: ubuntu_26_10
   subrepo: stonking/universe
   srcname: clifm
@@ -1345,6 +1345,42 @@
     - krekhov.dev@gmail.com
   categories:
     - universe/utils
+- repo: vaur
+  srcname: clifm
+  binname: clifm
+  visiblename: clifm
+  version: "1.29"
+  origversion: 1.29-1
+  status: newest
+  summary: The command line file manager
+  maintainers:
+    - archcrack@aur
+  licenses:
+    - GPL-2.0-or-later
+- repo: vaur
+  srcname: clifm-bin
+  binname: clifm-bin
+  visiblename: clifm-bin
+  version: "1.29"
+  origversion: 1.29-1
+  status: newest
+  summary: The command line file manager (binary version)
+  maintainers:
+    - archcrack@aur
+  licenses:
+    - GPL-2.0-or-later
+- repo: vaur
+  srcname: clifm-git
+  binname: clifm-git
+  visiblename: clifm-git
+  version: 1.1.r346.gec633a5
+  origversion: 1.1.r346.gec633a5-2
+  status: rolling
+  summary: The command line file manager (development version)
+  maintainers:
+    - archcrack@aur
+  licenses:
+    - GPL2
 - repo: void_x86_64
   subrepo: x86_64
   srcname: clifm
