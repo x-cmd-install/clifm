@@ -38,7 +38,7 @@ Total: **80,195** lines of code across **178** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,749 · **Forks**: 58 · **Open issues**: 231 · **Contributors**: 29
+- **Stars**: 1,750 · **Forks**: 58 · **Open issues**: 231 · **Contributors**: 29
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **80,195** lines of code across **178** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 1 | 1 | 1 | 1 | 6 |
-| last60d | 2026-10-30 | 0 | 3 | 1 | 2 | 1 | 14 |
-| 90d | 2026-09-30 | 0 | 5 | 1 | 4 | 1 | 23 |
-| last180d | 2026-07-02 | 1 | 5 | 1 | 6 | 2 | 293 |
-| 360d | 2026-01-03 | 4 | 11 | 1 | 11 | 6 | 813 |
-| last720d | 2025-01-08 | 9 | 14 | 1 | 32 | 9 | 1761 |
+| 30d | 2026-11-30 | 0 | 1 | 1 | 1 | 1 | 6 |
+| last60d | 2026-10-31 | 0 | 3 | 1 | 2 | 1 | 14 |
+| 90d | 2026-10-01 | 0 | 5 | 1 | 4 | 1 | 23 |
+| last180d | 2026-07-03 | 1 | 5 | 1 | 6 | 2 | 293 |
+| 360d | 2026-01-04 | 4 | 11 | 1 | 11 | 6 | 813 |
+| last720d | 2025-01-09 | 9 | 14 | 1 | 32 | 8 | 1755 |
 
 ## Release assets
 
@@ -62,21 +62,6 @@ Total: **80,195** lines of code across **178** files in the top 5 languages.
 | [clifm-1.29-linux-x86_64.tar.gz](https://github.com/leo-arch/clifm/releases/download/v1.29/clifm-1.29-linux-x86_64.tar.gz) | 1.5 MiB | `native/linux/x64` |
 | [clifm-1.29.tar.gz](https://github.com/leo-arch/clifm/releases/download/v1.29/clifm-1.29.tar.gz) | 1.6 MiB | `native/unknown` |
 | [clifm-1.29.tar.gz.sha256](https://github.com/leo-arch/clifm/releases/download/v1.29/clifm-1.29.tar.gz.sha256) | 84 B | `other` |
-
-## Distribution status
-
-Reported by **111** distros on [repology.org](https://repology.org/project/clifm). **28** are ✅ on the latest upstream release, **66** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.29` | ✅ latest |
-| Debian 14 | `1.29` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.26.3` | ⚠️ outdated |
-| Homebrew | `1.29` | ✅ latest |
-| Fedora rawhide | `1.28` | ⚠️ outdated |
-| Nix unstable | `1.29` | ✅ latest |
-| Void | `1.29` | ✅ latest |
-| Alpine edge | `1.28` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -87,4 +72,4 @@ Install metadata for clifm lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:28:29Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:53:22Z._
